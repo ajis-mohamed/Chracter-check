@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", "Segoe UI", sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #dbeafe, #c7d2fe);
+    padding: 20px;
+}
+
+div {
+    width: 460px;
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+    transition: 0.3s ease;
+}
+
+div:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.18);
+}
+
+#heading {
+    text-align: center;
+    font-size: 32px;
+    color: #1e3a8a;
+    margin-bottom: 8px;
+}
+
+#condition-heading {
+    text-align: center;
+    color: #64748b;
+    font-size: 15px;
+    margin-bottom: 22px;
+}
+
+#content-input {
+    width: 100%;
+    height: 220px;
+    padding: 18px;
+    border: 2px solid #cbd5e1;
+    border-radius: 14px;
+    resize: none;
+    font-size: 16px;
+    line-height: 1.6;
+    background: #f8fafc;
+    color: #1e293b;
+    outline: none;
+    transition: 0.3s;
+}
+
+#content-input::placeholder {
+    color: #94a3b8;
+}
+
+#content-input:focus {
+    border-color: #2563eb;
+    background: #ffffff;
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.15);
+}
+
+#letter-counting {
+    margin-top: 12px;
+    text-align: left;
+    font-size: 14px;
+    font-weight: 600;
+    color: #475569;
+}
+
+.warning {
+    margin-top: 15px;
+    padding: 12px;
+    text-align: center;
+    background: #fee2e2;
+    color: #dc2626;
+    border: 1px solid #fca5a5;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    display: none;
+}
+
+#submit {
+    width: 100%;
+    margin-top: 22px;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#submit:hover {
+    background: linear-gradient(135deg, #1d4ed8, #1e40af);
+    transform: translateY(-2px);
+}
+
+#submit:active {
+    transform: scale(0.98);
+}
