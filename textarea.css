@@ -14,7 +14,7 @@ body {
     padding: 20px;
 }
 
-div {
+.container {
     width: 460px;
     background: #ffffff;
     padding: 35px;
@@ -23,7 +23,7 @@ div {
     transition: 0.3s ease;
 }
 
-div:hover {
+.container:hover {
     transform: translateY(-6px);
     box-shadow: 0 20px 45px rgba(0, 0, 0, 0.18);
 }
@@ -88,7 +88,37 @@ div:hover {
     display: none;
 }
 
+.action {
+    display: flex;
+    gap: 10px;
+}
+
 #submit {
+    width: 100px;
+    margin-top: 22px;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #e0e0e0, #c8c8c8);
+    color: #333333;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+
+}
+
+#submit:hover {
+    background: linear-gradient(135deg, #e0e0e0, #c8c8c8);
+    color: #111111;
+    transform: translateY(-2px);
+}
+
+#submit:active {
+    transform: scale(0.98);
+}
+
+#clear {
     width: 100%;
     margin-top: 22px;
     padding: 14px;
@@ -102,11 +132,11 @@ div:hover {
     transition: 0.3s;
 }
 
-#submit:hover {
+#clear:hover {
     background: linear-gradient(135deg, #1d4ed8, #1e40af);
     transform: translateY(-2px);
 }
 
-#submit:active {
+#clear:active {
     transform: scale(0.98);
 }

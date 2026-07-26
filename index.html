@@ -7,14 +7,18 @@
     <link rel="stylesheet" href="./textarea.css">
 </head>
 <body>
-    <!--  -->
-    <div>
+
+    <div class="container">
         <h2 id="heading">Message Box</h2>
         <p id="condition-heading">200 Characters Max</p>
         <textarea id="content-input" name="message" maxlength="200" placeholder="Type Something"></textarea>
         <p id="letter-counting">0/200 characters (200 remaining)</p>
         <p class="warning" style="color: red;">⚠ Character limit reached!</p>
-        <button id="submit">Submit</button>
+        <div class="action">
+            <button id="submit">Clear</button>
+            <button id="clear">Submit</button>
+        </div>
+
     </div>
 
     <script src="./textarea.js"></script>
